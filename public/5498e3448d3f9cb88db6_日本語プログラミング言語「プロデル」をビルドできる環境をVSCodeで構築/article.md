@@ -1,7 +1,6 @@
 # はじめに
 VSCodeで「プロデル」アプリケーションをビルドして実行開始できるようにtasks.jsonとlaunch.jsonを構成してみます。
 
-
 # 前提条件
 Windows11 Pro 22H2
 VSCode(Visual Studo Code)　1.95.1
