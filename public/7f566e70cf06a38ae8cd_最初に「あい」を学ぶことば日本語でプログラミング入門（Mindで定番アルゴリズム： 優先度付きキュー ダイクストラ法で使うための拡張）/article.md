@@ -250,7 +250,7 @@ Mindの配列の基数は１です。基数０の配列を使った一般的な�
 
 ## テスト実行用メインプログラム
 
-```mind:pq4dijkstra.src
+```mind:pq4dijkstratest.src
 "pq4dijkstra"を　コンパイルする。
 
 メインとは （・　→　・）
